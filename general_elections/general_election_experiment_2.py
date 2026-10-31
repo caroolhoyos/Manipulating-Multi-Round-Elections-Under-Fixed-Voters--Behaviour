@@ -84,8 +84,8 @@ REGIONAL_PARTIES = [p for p in PARTIES if p not in _NATIONAL_PARTIES_SET]
 
 TARGET_PARTIES = NATIONAL_PARTIES
 PARTY_DIRECTORY_NAMES = {
-    "Movimiento Sumar": "sumar_movement",
-    "Más País": "more_country",
+    "Movimiento Sumar": "movimiento_sumar",
+    "Más País": "mas_pais",
     "En Comú Podem": "en_comu_podem",
     "En Común - Unidas Podemos": "en_comun_unidas_podemos",
     "Compromís": "compromis",

@@ -1,8 +1,7 @@
-# Master's Thesis
+# Hardness of the ad hoc design of multi-round electoral systems to obtain a desired outcome
 
-**Title:** *Hardness of the ad hoc design of multi-round electoral systems to obtain a desired outcome*
 
-**Authors:** Carolina Hoyos Agudo — <cahoyos@ucm.es>
+**Authors:** Carolina Hoyos-Agudo — <cahoyos@ucm.es>, Ismael Rodríguez <isrodrig@ucm.es>, Fernando Rubio <rubiod@ucm.es>
 
 ## Project structure
 
