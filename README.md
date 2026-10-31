@@ -34,8 +34,6 @@ CODE/
 │   ├── general_election_experiment_all_parties_early_stop.py
 │   └── results_*/
 │
-├── andalusia_election_data_2026/               # CIS study 3558
-│   └── MD3558/
 │
 └── general_election_data_2023/                 # CIS study 3411
     └── 3411_csv/
@@ -47,7 +45,6 @@ The real-data experiments use data from the **Spanish Centre for Sociological Re
 
 | Experiment | CIS study | Question | Expected path |
 |---|---|---|---|
-| 2026 Andalusia regional election | [Pre-election study 3558](https://www.cis.es/es/estudios/preelectoral-elecciones-autonomicas-2026-comunidad-autonoma-de-andalucia) | P8 | `andalusia_election_data_2026/MD3558/3558_num.csv` |
 | 2023 general election | [Pre-election study 3411](https://www.cis.es/es/estudios/preelectoral-elecciones-generales-2023) | P7 | `general_election_data_2023/3411_csv/3411_num.csv` |
 
 The original CSV contents, including their field names and data values, are intentionally preserved in their source language. Code identifiers, documentation, generated-output schemas, and project paths use English.
