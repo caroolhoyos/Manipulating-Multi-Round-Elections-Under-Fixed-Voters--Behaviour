@@ -63,8 +63,14 @@ def get_winner(survivors, scores=None, break_tie_by_score=False):
     if len(survivors) == 1:
         return survivors[0]
     if break_tie_by_score and survivors and scores:
-        # If several candidates survive, choose the one with the highest score
-        return max(survivors, key=scores.get)
+        # Randomly break a tie between the surviving candidates with the top score
+        highest_score = max(scores[candidate] for candidate in survivors)
+        leaders = [
+            candidate
+            for candidate in survivors
+            if scores[candidate] == highest_score
+        ]
+        return random.choice(leaders)
     return None
 
 
