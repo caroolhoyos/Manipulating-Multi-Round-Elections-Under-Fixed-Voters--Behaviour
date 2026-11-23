@@ -1,4 +1,4 @@
-# Hardness of the ad hoc design of multi-round electoral systems to obtain a desired outcome
+# Manipulating Multi-Round Elections Under Fixed Voters’ Behaviour: Computational hardness and practical resolution
 
 
 **Authors:** Carolina Hoyos-Agudo — <cahoyos@ucm.es>, Ismael Rodríguez <isrodrig@ucm.es>, Fernando Rubio <rubiod@ucm.es>
