@@ -1,7 +1,6 @@
-# Manipulating Multi-Round Elections Under Fixed Voters’ Behaviour: Computational hardness and practical resolution
+# Manipulating Multi-Round Elections Under Fixed Voters’ Preferences: Computational hardness and practical resolution
 
 
-**Authors:** Carolina Hoyos-Agudo — <cahoyos@ucm.es>, Ismael Rodríguez <isrodrig@ucm.es>, Fernando Rubio <rubiod@ucm.es>
 
 ## Project structure
 
